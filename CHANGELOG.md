@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.0](https://github.com/Bastetoi/boucher-de-perthes-website/compare/boucher-de-perthes-website-v1.3.0...boucher-de-perthes-website-v1.4.0) (2026-11-28)
+
+
+### Features
+
+* **web:** legible favicon for browsers and search results ([#14](https://github.com/Bastetoi/boucher-de-perthes-website/issues/14)) ([eeddb71](https://github.com/Bastetoi/boucher-de-perthes-website/commit/eeddb715bd8b3d5ab0610cb60f78d332e0ff0c48))
+
 ## [1.3.0](https://github.com/Bastetoi/boucher-de-perthes-website/compare/boucher-de-perthes-website-v1.2.1...boucher-de-perthes-website-v1.3.0) (2026-11-28)
 
 
