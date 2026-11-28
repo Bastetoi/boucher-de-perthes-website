@@ -4,6 +4,7 @@ import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import EventCard from '../../components/EventCard.astro';
 import { getEvents } from '../../lib/site';
+import { theaterEventLd } from '../../lib/jsonld';
 
 export async function getStaticPaths() {
   const shows = await getCollection('shows');
@@ -15,9 +16,11 @@ const { Content } = await render(show);
 const { upcoming, past } = await getEvents();
 const dates = [...upcoming, ...past.slice().reverse()].filter((e) => e.data.show.id === show.id);
 const { title, summary, author, director, cast, cover, gallery } = show.data;
+const ld = await theaterEventLd(upcoming.filter((e) => e.data.show.id === show.id), Astro.site!);
 ---
 
-<Base title={title} description={summary}>
+<Base title={author ? `${title}, de ${author}` : title} description={summary} image={cover}>
+  {ld.map((d) => <script slot="head" type="application/ld+json" set:html={JSON.stringify(d)} />)}
   <main class="page container" id="contenu">
     <h1>{title}</h1>
     <p class="lead">{summary}</p>

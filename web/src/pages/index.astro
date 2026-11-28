@@ -7,13 +7,16 @@ import HeroAccordion from '../components/HeroAccordion.astro';
 import logo from '../assets/brand/logo-light.svg';
 import hero from '../assets/photos/hero.jpg';
 import { SITE, getEvents, getNews } from '../lib/site';
+import { troupeLd } from '../lib/jsonld';
 
 const { upcoming } = await getEvents();
 const news = (await getNews()).slice(0, 3);
 const next = upcoming[0];
+const ld = await troupeLd(Astro.site!);
 ---
 
 <Base bare>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
   <main>
     <section class="hero">
       <Image src={hero} alt="Comédienne assise au bord de la scène, de profil, éclairée par un projecteur dans le noir" class="hero__photo" widths={[800, 1200, 1333]} sizes="100vw" loading="eager" />

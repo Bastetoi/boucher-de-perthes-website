@@ -5,10 +5,10 @@ import { getEvents } from '../lib/site';
 import { theaterEventLd } from '../lib/jsonld';
 
 const { upcoming, past } = await getEvents();
-const ld = await theaterEventLd(upcoming);
+const ld = await theaterEventLd(upcoming, Astro.site!);
 ---
 
-<Base title="Agenda" description="Les prochaines représentations et la billetterie.">
+<Base title="Agenda" description="Les prochaines représentations de théâtre des Boucher de Perthes à Lille : dates, lieux et billetterie.">
   {ld.map((d) => <script slot="head" type="application/ld+json" set:html={JSON.stringify(d)} />)}
   <main class="page container" id="contenu">
     <h1>Agenda</h1>
