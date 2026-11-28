@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.0](https://github.com/Bastetoi/boucher-de-perthes-website/compare/boucher-de-perthes-website-v1.2.1...boucher-de-perthes-website-v1.3.0) (2026-11-28)
+
+
+### Features
+
+* **web:** improve search engine visibility ([#11](https://github.com/Bastetoi/boucher-de-perthes-website/issues/11)) ([44d0a35](https://github.com/Bastetoi/boucher-de-perthes-website/commit/44d0a357a467619c801634354cf31ea25d07f467))
+
 ## [1.2.1](https://github.com/Bastetoi/boucher-de-perthes-website/compare/boucher-de-perthes-website-v1.2.0...boucher-de-perthes-website-v1.2.1) (2026-11-07)
 
 
