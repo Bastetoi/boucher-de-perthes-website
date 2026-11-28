@@ -28,8 +28,8 @@
 
 ## Référencement
 - [x] Sitemap (`/sitemap.xml`), `robots.txt`, titres et descriptions avec « théâtre amateur » et « Lille », image de partage 1200×630, JSON-LD `TheaterGroup` sur l'accueil et `TheaterEvent` enrichi (image, interprète, adresse)
-- [ ] Google Search Console : ajouter le domaine (vérification DNS via Cloudflare), soumettre `https://lesboucherdeperthes.com/sitemap.xml`
-- [ ] Bing Webmaster Tools (alimente aussi DuckDuckGo et Ecosia) : importer depuis Search Console
+- [x] Google Search Console : propriété Domaine validée sur le compte de la troupe (TXT `google-site-verification` dans Cloudflare, à ne pas supprimer), sitemap envoyé (2026-11-28)
+- [x] Bing Webmaster Tools (alimente aussi DuckDuckGo et Ecosia) : site importé depuis Search Console, sitemap soumis (2026-11-28)
 - [ ] Lien vers le site dans la bio Instagram, la page Facebook et la page AssoConnect
 - [ ] Demander un lien aux lieux de représentation et s'inscrire dans les agendas culturels lillois
 - [ ] Remplacer le lien Facebook `share/…` par l'URL publique de la page (`SITE.facebook`), plus fiable pour `sameAs`
