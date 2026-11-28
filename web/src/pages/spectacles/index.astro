@@ -6,7 +6,7 @@ import Base from '../../layouts/Base.astro';
 const shows = (await getCollection('shows')).sort((a, b) => b.data.season - a.data.season);
 ---
 
-<Base title="Spectacles" description="Les spectacles de la troupe.">
+<Base title="Spectacles" description="Les spectacles de la troupe de théâtre amateur Les Boucher de Perthes, à Lille : pièces en cours et créations passées.">
   <main class="page container" id="contenu">
     <h1>Spectacles</h1>
     {shows.length ? (

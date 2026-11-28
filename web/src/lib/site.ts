@@ -4,6 +4,7 @@ import { existsSync, readdirSync } from 'node:fs';
 export const SITE = {
   name: 'Les Boucher de Perthes',
   tagline: 'Troupe de théâtre',
+  city: 'Lille',
   email: 'lesboucherdeperthes@gmail.com',
   instagram: 'https://www.instagram.com/lesboucherdeperthes/',
   facebook: 'https://www.facebook.com/share/19eVfzg3bK/',

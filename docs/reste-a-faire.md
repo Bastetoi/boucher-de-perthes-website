@@ -26,6 +26,14 @@
 - [ ] Déploiement automatique à la release (image GHCR arm64 + mise à jour côté Pi), cf. ADR 0009, en dernier
 - [ ] Publier la V1 en mergeant la PR de release-please quand le contenu est prêt
 
+## Référencement
+- [x] Sitemap (`/sitemap.xml`), `robots.txt`, titres et descriptions avec « théâtre amateur » et « Lille », image de partage 1200×630, JSON-LD `TheaterGroup` sur l'accueil et `TheaterEvent` enrichi (image, interprète, adresse)
+- [ ] Google Search Console : ajouter le domaine (vérification DNS via Cloudflare), soumettre `https://lesboucherdeperthes.com/sitemap.xml`
+- [ ] Bing Webmaster Tools (alimente aussi DuckDuckGo et Ecosia) : importer depuis Search Console
+- [ ] Lien vers le site dans la bio Instagram, la page Facebook et la page AssoConnect
+- [ ] Demander un lien aux lieux de représentation et s'inscrire dans les agendas culturels lillois
+- [ ] Remplacer le lien Facebook `share/…` par l'URL publique de la page (`SITE.facebook`), plus fiable pour `sameAs`
+
 ## Décisions déjà prises
 - Nom : « Les Boucher de Perthes » (Boucher = nom de famille)
 - Accueil en vue large : accordéon vertical de 5 photos, teinte bordeaux sur les bandes repliées, bandes décoratives ; téléphone et tablette : photo unique
